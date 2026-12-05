@@ -1,0 +1,190 @@
+[
+  {
+    "name": "Three claims \u00b7 one evidence review",
+    "description": "Compare a supported target, an uncertain target and a permission restriction.",
+    "input": {
+      "claims": [
+        {
+          "id": "CL-101",
+          "label": "Faster completion in pilot A",
+          "direction": "decrease",
+          "mode": "percent",
+          "threshold": 20,
+          "minimumSample": 50,
+          "permission": true,
+          "baseline": {
+            "value": 100,
+            "low": 98,
+            "high": 102,
+            "unit": "minutes",
+            "metric": "completion-time",
+            "cohort": "pilot-A",
+            "periodDays": 30,
+            "sampleSize": 200
+          },
+          "current": {
+            "value": 70,
+            "low": 68,
+            "high": 72,
+            "unit": "minutes",
+            "metric": "completion-time",
+            "cohort": "pilot-A",
+            "periodDays": 30,
+            "sampleSize": 200
+          }
+        },
+        {
+          "id": "CL-102",
+          "label": "Stretch target remains uncertain",
+          "direction": "decrease",
+          "mode": "percent",
+          "threshold": 30,
+          "minimumSample": 50,
+          "permission": true,
+          "baseline": {
+            "value": 100,
+            "low": 98,
+            "high": 102,
+            "unit": "minutes",
+            "metric": "completion-time",
+            "cohort": "pilot-A",
+            "periodDays": 30,
+            "sampleSize": 200
+          },
+          "current": {
+            "value": 70,
+            "low": 68,
+            "high": 72,
+            "unit": "minutes",
+            "metric": "completion-time",
+            "cohort": "pilot-A",
+            "periodDays": 30,
+            "sampleSize": 200
+          }
+        },
+        {
+          "id": "CL-103",
+          "label": "No publication permission",
+          "direction": "decrease",
+          "mode": "absolute",
+          "threshold": 10,
+          "permission": false,
+          "baseline": {
+            "value": 100,
+            "low": 98,
+            "high": 102,
+            "unit": "minutes",
+            "metric": "completion-time",
+            "cohort": "pilot-A",
+            "periodDays": 30,
+            "sampleSize": 200
+          },
+          "current": {
+            "value": 70,
+            "low": 68,
+            "high": 72,
+            "unit": "minutes",
+            "metric": "completion-time",
+            "cohort": "pilot-A",
+            "periodDays": 30,
+            "sampleSize": 200
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "Incomparable and incomplete evidence",
+    "description": "Cohort mismatch, zero baseline and missing measurement must remain visible.",
+    "input": {
+      "claims": [
+        {
+          "id": "CL-101",
+          "label": "Faster completion in pilot A",
+          "direction": "decrease",
+          "mode": "percent",
+          "threshold": 20,
+          "minimumSample": 50,
+          "permission": true,
+          "baseline": {
+            "value": 100,
+            "low": 98,
+            "high": 102,
+            "unit": "minutes",
+            "metric": "completion-time",
+            "cohort": "pilot-A",
+            "periodDays": 30,
+            "sampleSize": 200
+          },
+          "current": {
+            "value": 70,
+            "low": 68,
+            "high": 72,
+            "unit": "minutes",
+            "metric": "completion-time",
+            "cohort": "pilot-B",
+            "periodDays": 30,
+            "sampleSize": 200
+          }
+        },
+        {
+          "id": "CL-102",
+          "label": "Stretch target remains uncertain",
+          "direction": "decrease",
+          "mode": "percent",
+          "threshold": 30,
+          "minimumSample": 50,
+          "permission": true,
+          "baseline": {
+            "value": 0,
+            "low": 0,
+            "high": 0,
+            "unit": "minutes",
+            "metric": "completion-time",
+            "cohort": "pilot-A",
+            "periodDays": 30,
+            "sampleSize": 200
+          },
+          "current": {
+            "value": 70,
+            "low": 68,
+            "high": 72,
+            "unit": "minutes",
+            "metric": "completion-time",
+            "cohort": "pilot-A",
+            "periodDays": 30,
+            "sampleSize": 200
+          }
+        },
+        {
+          "id": "CL-103",
+          "label": "No publication permission",
+          "direction": "decrease",
+          "mode": "absolute",
+          "threshold": 10,
+          "permission": true,
+          "baseline": {
+            "value": 100,
+            "low": 98,
+            "high": 102,
+            "unit": "minutes",
+            "metric": "completion-time",
+            "cohort": "pilot-A",
+            "periodDays": 30,
+            "sampleSize": 200
+          },
+          "current": {
+            "value": null,
+            "low": null,
+            "high": null,
+            "unit": "minutes",
+            "metric": "completion-time",
+            "cohort": "pilot-A",
+            "periodDays": 30,
+            "sampleSize": 200
+          }
+        }
+      ]
+    }
+  }
+]
